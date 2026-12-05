@@ -73,6 +73,8 @@ http://85.11.189.178:8080/bTV/index.m3u8
 https://live.ecomservice.bg/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Kanal0.bg" tvg-name="Kanal 0" tvg-logo="https://i.imgur.com/mycxET5.jpg" group-title="Genel",Kanal 0
 https://old.rn-tv.com/k0/stream.m3u8
+#EXTINF:-1 tvg-id="MaxOne.bg" tvg-name="Max One" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/74/Logo_of_MAXOne.png" group-title="Genel",Max One
+http://92.247.25.42:11175/
 #EXTINF:-1 tvg-id="Nova.bg" tvg-name="Nova" tvg-logo="https://i.imgur.com/WCsPSLX.png" group-title="Genel",Nova
 http://213.91.179.28:8000/play/a03l
 #EXTINF:-1 tvg-id="RMTV.bg" tvg-name="RMTV" tvg-logo="https://rmtv.bg/img/logo.png" group-title="Genel",RMTV

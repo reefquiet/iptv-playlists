@@ -3,9 +3,9 @@
 http://213.91.179.28:8000/play/a047
 #EXTINF:-1 tvg-id="H2.bg" tvg-name="H2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" group-title="Belgesel",H2
 http://213.91.179.28:8000/play/a03r
-#EXTINF:-1 tvg-id="History.bg" tvg-name="History" group-title="Belgesel",History
+#EXTINF:-1 tvg-id="History.bg" tvg-name="History" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9f/History_2021_%28Flat%29.svg/revision/latest?cb=20220530070539" group-title="Belgesel",History
 http://213.91.179.28:8000/play/a0c1
-#EXTINF:-1 tvg-id="ID.bg" tvg-name="ID" group-title="Belgesel",ID
+#EXTINF:-1 tvg-id="ID.bg" tvg-name="ID" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/21/Investigation_Discovery_%28No_Excuse_For_Abuse%29.svg/revision/latest?cb=20261123012003" group-title="Belgesel",ID
 http://213.91.179.28:8000/play/a0c0
 #EXTINF:-1 tvg-id="NationalGeographic.bg" tvg-name="National Geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Belgesel",National Geographic
 http://213.91.179.28:8000/play/a0ct
@@ -45,7 +45,7 @@ http://212.70.131.37:8000/play/a08b
 http://213.91.179.28:8000/play/a05h
 #EXTINF:-1 tvg-id="CineStarActionBulgaria.bg" tvg-name="CineStar Action Bulgaria" tvg-logo="https://i.imgur.com/bTf7A9J.png" group-title="Film",CineStar Action Bulgaria
 http://213.91.179.28:8000/play/a06b
-#EXTINF:-1 tvg-id="Diema.bg" tvg-name="Diema" group-title="Film",Diema
+#EXTINF:-1 tvg-id="Diema.bg" tvg-name="Diema" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b2/Diema.png/revision/latest?cb=20170315162656" group-title="Film",Diema
 http://213.91.179.28:8000/play/a045
 #EXTINF:-1 tvg-id="KinoNova.bg" tvg-name="Kino Nova" tvg-logo="https://i.imgur.com/hMqEY0J.png" group-title="Film",Kino Nova
 http://213.91.179.28:8000/play/a041

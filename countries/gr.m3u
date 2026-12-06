@@ -31,7 +31,7 @@ http://push-int.siliconweb.com/bestTV/stream/playlist.m3u8
 https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8
 #EXTINF:-1 tvg-id="CenterTV.gr" tvg-name="Center TV" tvg-logo="https://i.imgur.com/52JW71Q.png" group-title="Genel",Center TV
 https://eu1.streams.gr:8081/centertv/index.m3u8
-#EXTINF:-1 tvg-id="Channel8.gr" tvg-name="Channel 8" tvg-logo="https://www.channel8.gr/img/channel8.png" group-title="Genel",Channel 8
+#EXTINF:-1 tvg-id="Channel8.gr" tvg-name="Channel 8" tvg-logo="https://channel8.gr/assets/img/branding/Channel-8-Corporate-Identity-Default.svg" group-title="Genel",Channel 8
 https://gra1.crystalweb.net:1936/channel8/channel8/playlist.m3u8
 #EXTINF:-1 tvg-id="Choice.gr" tvg-name="Choice" tvg-logo="https://i.imgur.com/m7gb941.png" group-title="Genel",Choice
 https://eu1.streams.gr:8081/choicetv/index.m3u8
@@ -75,7 +75,7 @@ https://live.neatv.gr:8888/hls/neatv.m3u8
 https://srv.streamserver.gr:3451/stream/play.m3u8
 #EXTINF:-1 tvg-id="OneChannel.gr" tvg-name="One Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/37/One_Channel_Logo_2019.png" group-title="Genel",One Channel
 https://onechannel.siliconweb.com/one/stream/chunks.m3u8
-#EXTINF:-1 tvg-id="OpenTV.gr" tvg-name="Open TV" tvg-logo="https://upload.wikimedia.org/wikipedia/el/thumb/e/e5/Open_TV_logo.png/960px-Open_TV_logo.png" group-title="Genel",Open TV
+#EXTINF:-1 tvg-id="OpenTV.gr" tvg-name="Open TV" tvg-logo="https://opentv-static.siliconweb.com/images/Mac-512pt.png" group-title="Genel",Open TV
 https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
 #EXTINF:-1 tvg-id="PellaTV.gr" tvg-name="Pella TV" tvg-logo="https://i.imgur.com/JnDXKZo.png" group-title="Genel",Pella TV
 https://video.streams.ovh:1936/pellatv/pellatv/master.m3u8

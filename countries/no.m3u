@@ -15,5 +15,7 @@ https://nrk-live-no.akamaized.net/nrk2/muxed.m3u8
 https://streamnorge.com:8088/hls/tvo.m3u8
 #EXTINF:-1 tvg-id="TVModum.no" tvg-name="TVModum" tvg-logo="https://i.imgur.com/kljua5X.png" group-title="Genel",TVModum
 https://cdn010.panaccess.com/5677_streams/TVMODUM/index.m3u8
+#EXTINF:-1 tvg-id="Eurosport.no" tvg-name="Eurosport" tvg-logo="https://i.imgur.com/zrvkTRL.png" group-title="Spor",Eurosport
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485
 #EXTINF:-1 tvg-id="NRKSuper.no" tvg-name="NRK Super" tvg-logo="https://i.imgur.com/xIATe2T.png" group-title="Çocuk",NRK Super
 https://nrk-live-no.akamaized.net/nrksuper/muxed.m3u8

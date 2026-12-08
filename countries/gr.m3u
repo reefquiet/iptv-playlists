@@ -59,7 +59,7 @@ https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8
 https://183.giatvcdn.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8
 #EXTINF:-1 tvg-id="IonianTV.gr" tvg-name="Ionian TV" tvg-logo="https://i.imgur.com/JILN3kS.png" group-title="Genel",Ionian TV
 http://stream.ioniantv.gr:8081/ionian/live/playlist.m3u8
-#EXTINF:-1 tvg-id="KontraChannel.gr" tvg-name="Kontra Channel" tvg-logo="https://kontrachannel.gr/images/kontrachannel24.png" group-title="Genel",Kontra Channel
+#EXTINF:-1 tvg-id="KontraChannel.gr" tvg-name="Kontra Channel" tvg-logo="https://kontrachannel.gr/wp-content/uploads/2026/09/kontrachannel24.png" group-title="Genel",Kontra Channel
 https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8
 #EXTINF:-1 tvg-id="KosTV.gr" tvg-name="Kos TV" tvg-logo="https://i.imgur.com/bdJnQ1W.png" group-title="Genel",Kos TV
 https://eu1.streams.gr:8081/kostv/index.m3u8

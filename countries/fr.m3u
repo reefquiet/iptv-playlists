@@ -151,6 +151,8 @@ https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8
 #EXTINF:-1 tvg-id="SerieClub.fr" tvg-name="Serie Club" tvg-logo="https://i.imgur.com/V8wRRg5.png" group-title="Genel",Serie Club
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Sud1ere.fr" tvg-name="Sud1ere" tvg-logo="https://i.imgur.com/kBlGH1K.png" group-title="Genel",Sud1ere
+https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8
 #EXTINF:-1 tvg-id="Syfy.fr" tvg-name="Syfy" tvg-logo="https://i.imgur.com/gUOXdjv.png" group-title="Genel",Syfy
 http://99.27.51.147:8080/SYFY/index.m3u8
 #EXTINF:-1 tvg-id="T18.fr" tvg-name="T18" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Logo_de_la_chaine_T18.svg/500px-Logo_de_la_chaine_T18.svg.png" group-title="Genel",T18

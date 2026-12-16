@@ -49,6 +49,8 @@ http://5.180.164.197:8080/ARTEFR/index.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="M6.fr" tvg-name="M6" tvg-logo="https://i.imgur.com/7GVp3fW.png" group-title="Eğlence",M6
 http://99.27.51.147:8080/M6/index.m3u8
+#EXTINF:-1 tvg-id="M6International.fr" tvg-name="M6 International" tvg-logo="https://i.imgur.com/67KIo8a.png" group-title="Eğlence",M6 International
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778
 #EXTINF:-1 tvg-id="MTV.fr" tvg-name="MTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="Eğlence",MTV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="PersianaReality.fr" tvg-name="Persiana Reality" group-title="Eğlence",Persiana Reality

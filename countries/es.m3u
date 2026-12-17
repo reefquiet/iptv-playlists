@@ -35,6 +35,8 @@ https://cdn318.fractalmedia.es/318/live/hls/tvc/master.m3u8
 https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVOJesus.es" tvg-name="TVO Jesus" tvg-logo="https://tvomix.com/Logos/Tvojesus.png" group-title="Din",TVO Jesus
 https://cloud.tvomix.com/TVOJESUS/index.m3u8
+#EXTINF:-1 tvg-id="AtreseriesInternacional.es" tvg-name="Atreseries Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png" group-title="Dizi",Atreseries Internacional
+http://200.115.120.1:8000/play/ca0101/index.m3u8
 #EXTINF:-1 tvg-id="Squirrel2.es" tvg-name="Squirrel 2" tvg-logo="https://i.imgur.com/BDv4ubA.png" group-title="Dizi",Squirrel 2
 https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 #EXTINF:-1 tvg-id="TodoNovelas.es" tvg-name="Todo Novelas" tvg-logo="https://i.imgur.com/NuYwGok.png" group-title="Dizi",Todo Novelas

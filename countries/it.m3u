@@ -99,6 +99,8 @@ http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8
 #EXTINF:-1 tvg-id="SkyPrimafila16.it" tvg-name="Sky Primafila 16" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Film",Sky Primafila 16
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila18.it" tvg-name="Sky Primafila 18" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Film",Sky Primafila 18
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8
 #EXTINF:-1 tvg-id="SkyPrimafila2.it" tvg-name="Sky Primafila 2" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Film",Sky Primafila 2
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8
 #EXTINF:-1 tvg-id="SkyPrimafila4.it" tvg-name="Sky Primafila 4" tvg-logo="https://i.imgur.com/tSH7Jo8.png" group-title="Film",Sky Primafila 4
@@ -577,6 +579,10 @@ http://edge01.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8
 #EXTINF:-1 tvg-id="SkySportMotoGP.it" tvg-name="Sky Sport Moto GP" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sky_Sport_MotoGP_-_Logo_2020.svg/960px-Sky_Sport_MotoGP_-_Logo_2020.svg.png" group-title="Spor",Sky Sport Moto GP
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8
+#EXTINF:-1 tvg-id="SkySportTennis.it" tvg-name="Sky Sport Tennis" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png" group-title="Spor",Sky Sport Tennis
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8
+#EXTINF:-1 tvg-id="SkySportUno.it" tvg-name="Sky Sport Uno" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Sky_Sport_Uno_-_Logo_2020.svg/960px-Sky_Sport_Uno_-_Logo_2020.svg.png" group-title="Spor",Sky Sport Uno
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
 #EXTINF:-1 tvg-id="Sportitalia.it" tvg-name="Sportitalia" tvg-logo="https://i.imgur.com/0CJGGgd.png" group-title="Spor",Sportitalia
 https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
 #EXTINF:-1 tvg-id="Sportitalia24.it" tvg-name="Sportitalia 24" tvg-logo="https://i.imgur.com/RSwnoLn.png" group-title="Spor",Sportitalia 24
@@ -589,6 +595,8 @@ https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3
 https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
 #EXTINF:-1 tvg-id="TRSport.it" tvg-name="TR Sport" tvg-logo="https://i.imgur.com/ELXmaqg.png" group-title="Spor",TR Sport
 https://livetr.teleromagna.it/mia/live/playlist.m3u8
+#EXTINF:-1 tvg-id="ZonaDAZN.it" tvg-name="Zona DAZN" tvg-logo="https://i.imgur.com/Jop3Vip.png" group-title="Spor",Zona DAZN
+http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
 #EXTINF:-1 tvg-id="AlmaTV.it" tvg-name="Alma TV" tvg-logo="https://i.imgur.com/MfFOnJp.png" group-title="Yaşam",Alma TV
 http://151.0.207.99:1935/AlmaTv/AlmaTv/playlist.m3u8
 #EXTINF:-1 tvg-id="ClassTVModa.it" tvg-name="Class TV Moda" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Class-tv-moda.png/960px-Class-tv-moda.png" group-title="Yaşam",Class TV Moda

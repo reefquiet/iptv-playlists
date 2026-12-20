@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="DiscoveryChannel.no" tvg-name="Discovery Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Eğlence",Discovery Channel
+http://edge02.cdn.omxx.net/live/no/no/discovery/discovery_channel_hd/index.m3u8
 #EXTINF:-1 tvg-id="NRK3.no" tvg-name="NRK3" tvg-logo="https://i.imgur.com/TNhV2I7.png" group-title="Eğlence",NRK3
 https://nrk-live-no.akamaized.net/nrk3/muxed.m3u8
 #EXTINF:-1 tvg-id="CanalMotor.no" tvg-name="Canal Motor" tvg-logo="https://i.imgur.com/nCAt3QN.png" group-title="Genel",Canal Motor
@@ -15,5 +17,9 @@ https://nrk-live-no.akamaized.net/nrk2/muxed.m3u8
 https://streamnorge.com:8088/hls/tvo.m3u8
 #EXTINF:-1 tvg-id="TVModum.no" tvg-name="TVModum" tvg-logo="https://i.imgur.com/kljua5X.png" group-title="Genel",TVModum
 https://cdn010.panaccess.com/5677_streams/TVMODUM/index.m3u8
+#EXTINF:-1 tvg-id="TVNorge.no" tvg-name="TVNorge" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/TVNorge_Logo_2024.svg/960px-TVNorge_Logo_2024.svg.png" group-title="Genel",TVNorge
+http://edge02.cdn.omxx.net/live/no/no/unit/tv_norge_hd/index.m3u8
+#EXTINF:-1 tvg-id="FEM.no" tvg-name="FEM" tvg-logo="https://i.imgur.com/8WHxcei.png" group-title="Yaşam",FEM
+http://edge02.cdn.omxx.net/live/no/no/unit/fem/index.m3u8
 #EXTINF:-1 tvg-id="NRKSuper.no" tvg-name="NRK Super" tvg-logo="https://i.imgur.com/xIATe2T.png" group-title="Çocuk",NRK Super
 https://nrk-live-no.akamaized.net/nrksuper/muxed.m3u8

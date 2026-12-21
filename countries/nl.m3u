@@ -311,9 +311,23 @@ https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 #EXTINF:-1 tvg-id="InTrouble.nl" tvg-name="InTrouble" tvg-logo="https://cdn.uc.assets.prezly.com/28ebc4a6-cfda-4bb1-9b9c-14e2c3da67a8/InTrouble_portraitOrange.png" group-title="Spor",InTrouble
 https://amg00861-amg00861c6-rlaxx-uk-3951.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport.nl" tvg-name="Ziggo Sport" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0e/Ziggo_Sport_logo.svg" group-title="Spor",Ziggo Sport
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport2.nl" tvg-name="Ziggo Sport 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0e/Ziggo_Sport_logo.svg" group-title="Spor",Ziggo Sport 2
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport3.nl" tvg-name="Ziggo Sport 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0e/Ziggo_Sport_logo.svg" group-title="Spor",Ziggo Sport 3
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport4.nl" tvg-name="Ziggo Sport 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0e/Ziggo_Sport_logo.svg" group-title="Spor",Ziggo Sport 4
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_4/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport5.nl" tvg-name="Ziggo Sport 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0e/Ziggo_Sport_logo.svg" group-title="Spor",Ziggo Sport 5
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_5/index.m3u8
+#EXTINF:-1 tvg-id="ZiggoSport6.nl" tvg-name="Ziggo Sport 6" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0e/Ziggo_Sport_logo.svg" group-title="Spor",Ziggo Sport 6
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_6/index.m3u8
 #EXTINF:-1 tvg-id="FashionBox.nl" tvg-name="FashionBox" tvg-logo="https://i.imgur.com/Taqj4yi.png" group-title="Yaşam",FashionBox
 https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="INFAST.nl" tvg-name="INFAST" tvg-logo="https://cdn.uc.assets.prezly.com/1b9c9500-cb43-449b-9eb6-9579640ec904/InFast_portrait-red.png" group-title="Yaşam",INFAST
 https://amg00861-terninternation-lifestyle-samsungau-kdlyy.amagi.tv/playlist/amg00861-terninternation-lifestyle-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.nl" tvg-name="Nickelodeon" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Çocuk",Nickelodeon
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
+#EXTINF:-1 tvg-id="NicktoonsScandinavia.nl" tvg-name="Nicktoons Scandinavia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="Çocuk",Nicktoons Scandinavia
+http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8

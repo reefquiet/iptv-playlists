@@ -21,5 +21,7 @@ https://cdn010.panaccess.com/5677_streams/TVMODUM/index.m3u8
 http://edge02.cdn.omxx.net/live/no/no/unit/tv_norge_hd/index.m3u8
 #EXTINF:-1 tvg-id="FEM.no" tvg-name="FEM" tvg-logo="https://i.imgur.com/8WHxcei.png" group-title="Yaşam",FEM
 http://edge02.cdn.omxx.net/live/no/no/unit/fem/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.no" tvg-name="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="Çocuk",Nickelodeon
+http://edge02.cdn.omxx.net/live/no/no/nickelodeon/nickelodeon_hd/index.m3u8
 #EXTINF:-1 tvg-id="NRKSuper.no" tvg-name="NRK Super" tvg-logo="https://i.imgur.com/xIATe2T.png" group-title="Çocuk",NRK Super
 https://nrk-live-no.akamaized.net/nrksuper/muxed.m3u8

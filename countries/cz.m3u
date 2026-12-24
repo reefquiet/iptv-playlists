@@ -83,8 +83,6 @@ http://88.212.15.50/live/test_prima_show_hevc_25p/playlist.m3u8
 http://88.212.15.50/live/test_prima_star_hevc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="PrimaZoom.cz" tvg-name="Prima Zoom" tvg-logo="https://i.imgur.com/uNJqZ6p.png" group-title="Genel",Prima Zoom
 http://88.212.15.50/live/prima_zoom_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="RTMPlus.cz" tvg-name="RTM+" tvg-logo="https://i.imgur.com/RNdcP2J.png" group-title="Genel",RTM+
-https://www.rtmplus.cz/live/1-playlist.m3u8
 #EXTINF:-1 tvg-id="TelevizePrerov.cz" tvg-name="Televize Prerov" tvg-logo="https://i.imgur.com/opuhDX9.png" group-title="Genel",Televize Prerov
 https://173.212.247.21/live/tvprerov.m3u8
 #EXTINF:-1 tvg-id="TelevizeSeznam.cz" tvg-name="Televize Seznam" tvg-logo="https://i.imgur.com/TpQ8PRb.png" group-title="Genel",Televize Seznam

@@ -303,6 +303,10 @@ http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8
 #EXTINF:-1 tvg-id="TV4Tennis.se" tvg-name="TV4 Tennis" tvg-logo="https://i.imgur.com/ZW4rCG1.png" group-title="Spor",TV4 Tennis
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8
+#EXTINF:-1 tvg-id="VSportExtra.se" tvg-name="V Sport Extra" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/32/V_Sport_Extra_HD_%282020%29.svg" group-title="Spor",V Sport Extra
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8
+#EXTINF:-1 tvg-id="VSportFootball.se" tvg-name="V Sport Football" tvg-logo="https://i.imgur.com/Bcrax0t.png" group-title="Spor",V Sport Football
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8
 #EXTINF:-1 tvg-id="VSportGolf.se" tvg-name="V Sport Golf" tvg-logo="https://i.imgur.com/r3XbOmM.png" group-title="Spor",V Sport Golf
 http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
 #EXTINF:-1 tvg-id="VSportMotor.se" tvg-name="V Sport Motor" tvg-logo="https://i.imgur.com/nNPkqrD.png" group-title="Spor",V Sport Motor

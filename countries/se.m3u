@@ -7,8 +7,6 @@ https://jmp2.uk/plu-664f132c8ea5560008ce4d86.m3u8
 https://jmp2.uk/plu-65d87a66ec9fda0008a5ac11.m3u8
 #EXTINF:-1 tvg-id="SouthParkIntotheStars.se" tvg-name="South Park: Into the Stars" tvg-logo="https://images.pluto.tv/channels/664f0eaa8ce31100088036bd/colorLogoPNG.png" group-title="Animasyon",South Park: Into the Stars
 https://jmp2.uk/plu-664f0eaa8ce31100088036bd.m3u8
-#EXTINF:-1 tvg-id="NationalGeographic.se" tvg-name="National Geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Belgesel",National Geographic
-http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAlienInvasion.se" tvg-name="Pluto TV Alien Invasion" tvg-logo="https://images.pluto.tv/channels/650999b86a841400083bd1ab/colorLogoPNG.png" group-title="Belgesel",Pluto TV Alien Invasion
 https://jmp2.uk/plu-650999b86a841400083bd1ab.m3u8
 #EXTINF:-1 tvg-id="PlutoTVDokumentar.se" tvg-name="Pluto TV Dokumentar" tvg-logo="https://images.pluto.tv/channels/62b30b0060a9ca0007d628b4/colorLogoPNG.png" group-title="Belgesel",Pluto TV Dokumentar
@@ -19,8 +17,6 @@ https://jmp2.uk/plu-61b86c6ef30f5d0007e4c6d1.m3u8
 https://jmp2.uk/plu-677d3ad04bd63600082f7c54.m3u8
 #EXTINF:-1 tvg-id="PlutoTVVerdenskrigene.se" tvg-name="Pluto TV Verdenskrigene" tvg-logo="https://images.pluto.tv/channels/677d397b60fbeb00084b0bff/colorLogoPNG_1759437735629.png" group-title="Belgesel",Pluto TV Verdenskrigene
 https://jmp2.uk/plu-677d397b60fbeb00084b0bff.m3u8
-#EXTINF:-1 tvg-id="TV4Fakta.se" tvg-name="TV4 Fakta" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ef/TV4_Fakta_Logo_2023.svg" group-title="Belgesel",TV4 Fakta
-http://edge02.cdn.omxx.net/live/se/se/unit/tv4_fakta/index.m3u8
 #EXTINF:-1 tvg-id="Kanal10Asia.se" tvg-name="Kanal 10 Asia" tvg-logo="https://i.imgur.com/tY7IJva.png" group-title="Din",Kanal 10 Asia
 http://cdn-kanal10.crossnet.net:1935/kanal10/kanal10asia/playlist.m3u8
 #EXTINF:-1 tvg-id="2900Happiness.se" tvg-name="2900 Happiness" tvg-logo="https://images.pluto.tv/channels/6720bc6cdaad7f000872a6e2/colorLogoPNG.png" group-title="Dizi",2900 Happiness
@@ -69,8 +65,6 @@ https://jmp2.uk/plu-693ae48864476d678e9b6235.m3u8
 https://jmp2.uk/plu-645cb7857cb4b1000859c57c.m3u8
 #EXTINF:-1 tvg-id="UngaMammor.se" tvg-name="Unga Mammor" tvg-logo="https://images.pluto.tv/channels/61c1e1c445b45d0007aad03e/colorLogoPNG.png" group-title="Dizi",Unga Mammor
 https://jmp2.uk/plu-61c1e1c445b45d0007aad03e.m3u8
-#EXTINF:-1 tvg-id="VSeries.se" tvg-name="V Series" tvg-logo="https://i.imgur.com/lAw6MgO.png" group-title="Dizi",V Series
-http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8
 #EXTINF:-1 tvg-id="Wildfire.se" tvg-name="Wildfire" tvg-logo="https://images.pluto.tv/channels/62b9b63d3bbe9000073c0a2d/colorLogoPNG.png" group-title="Dizi",Wildfire
 https://jmp2.uk/plu-62b9b63d3bbe9000073c0a2d.m3u8
 #EXTINF:-1 tvg-id="Kunskapskanalen.se" tvg-name="Kunskapskanalen" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4a/Kunskapskanalen_HD_Logo.svg" group-title="Eğitim",Kunskapskanalen
@@ -111,10 +105,6 @@ https://jmp2.uk/plu-6442512cee6a2f0008d3351f.m3u8
 https://jmp2.uk/plu-6537abf42cf1310008441686.m3u8
 #EXTINF:-1 tvg-id="JerseyShoreFamilyVacation.se" tvg-name="Jersey Shore Family Vacation" tvg-logo="https://images.pluto.tv/channels/6728c831c7626f0008b28127/colorLogoPNG.png" group-title="Eğlence",Jersey Shore Family Vacation
 https://jmp2.uk/plu-6728c831c7626f0008b28127.m3u8
-#EXTINF:-1 tvg-id="Kanal5.se" tvg-name="Kanal 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d3/Kanal_5_%26_TV5_Logo_2024.svg" group-title="Eğlence",Kanal 5
-http://edge02.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
-#EXTINF:-1 tvg-id="Kanal9.se" tvg-name="Kanal 9" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/df/Kanal_9_Logo_2024.svg" group-title="Eğlence",Kanal 9
-http://edge02.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8
 #EXTINF:-1 tvg-id="LangtfraBryggen.se" tvg-name="Langt fra Bryggen" tvg-logo="https://images.pluto.tv/channels/654a3fe6986ad20008a42add/colorLogoPNG.png" group-title="Eğlence",Langt fra Bryggen
 https://jmp2.uk/plu-654a3fe6986ad20008a42add.m3u8
 #EXTINF:-1 tvg-id="Luksusfaelden.se" tvg-name="Luksusfaelden" tvg-logo="https://images.pluto.tv/channels/61c19b7785706b00072d421a/colorLogoPNG.png" group-title="Eğlence",Luksusfaelden
@@ -199,12 +189,6 @@ https://jmp2.uk/plu-6400c281dff38e00083f59da.m3u8
 https://jmp2.uk/plu-693add137e308621c051e733.m3u8
 #EXTINF:-1 tvg-id="TheTwilightZone.se" tvg-name="The Twilight Zone" tvg-logo="https://images.pluto.tv/channels/6512ec9f3a0d700008db4f0c/colorLogoPNG.png" group-title="Film",The Twilight Zone
 https://jmp2.uk/plu-6512ec9f3a0d700008db4f0c.m3u8
-#EXTINF:-1 tvg-id="TV4Film.se" tvg-name="TV4 Film" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/TV4_Film_Logo_2023.svg" group-title="Film",TV4 Film
-http://edge02.cdn.omxx.net/live/se/se/unit/tv4_film/index.m3u8
-#EXTINF:-1 tvg-id="VFilmHits.se" tvg-name="V Film Hits" tvg-logo="https://i.imgur.com/ga6EOsb.png" group-title="Film",V Film Hits
-http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
-#EXTINF:-1 tvg-id="VFilmPremiere.se" tvg-name="V Film Premiere" tvg-logo="https://i.imgur.com/zksR17q.png" group-title="Film",V Film Premiere
-http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8
 #EXTINF:-1 tvg-id="ViafreeMovies.se" tvg-name="Viafree Movies" tvg-logo="https://images.pluto.tv/channels/62bebc3459624e00078209c3/colorLogoPNG.png" group-title="Film",Viafree Movies
 https://jmp2.uk/plu-62bebc3459624e00078209c3.m3u8
 #EXTINF:-1 tvg-id="AryenTV.se" tvg-name="Aryen TV" tvg-logo="https://i.imgur.com/hIhzT7t.png" group-title="Genel",Aryen TV
@@ -213,10 +197,6 @@ https://aryen.tv/live/tv/playlist.m3u8
 https://jmp2.uk/plu-69c290eeed1b1f1acb446dd8.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMotor.se" tvg-name="Pluto TV Motor" tvg-logo="https://images.pluto.tv/channels/68ac51dede4a734954b5a67a/colorLogoPNG_1761126157471.png" group-title="Genel",Pluto TV Motor
 https://jmp2.uk/plu-68ac51dede4a734954b5a67a.m3u8
-#EXTINF:-1 tvg-id="SFkanalen.se" tvg-name="SF-kanalen" tvg-logo="https://i.imgur.com/YpnN63k.png" group-title="Genel",SF-kanalen
-http://edge02.cdn.omxx.net/live/se/se/unit/sf_kanalen/index.m3u8
-#EXTINF:-1 tvg-id="Sjuan.se" tvg-name="Sjuan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Sjuan_2018.svg/960px-Sjuan_2018.svg.png" group-title="Genel",Sjuan
-http://edge02.cdn.omxx.net/live/se/se/unit/sjuan/index.m3u8
 #EXTINF:-1 tvg-id="SVTBarnSVT24.se" tvg-name="SVT Barn/SVT24" tvg-logo="https://i.imgur.com/uMEwuTH.png" group-title="Genel",SVT Barn/SVT24
 https://svt-live-channel.akamaized.net/l6/se/svtb/master-fmp4.m3u8?defaultSubLang=1&format=hls
 #EXTINF:-1 tvg-id="SVT1.se" tvg-name="SVT1" tvg-logo="https://i.imgur.com/ci0wMnc.png" group-title="Genel",SVT1
@@ -225,10 +205,6 @@ https://svt-live-channel.akamaized.net/l4/se/svt1/master-fmp4.m3u8?defaultSubLan
 https://svt-live-channel.akamaized.net/l6/se/svt2/master-fmp4.m3u8?defaultSubLang=1&format=hls
 #EXTINF:-1 tvg-id="TheMillers.se" tvg-name="The Millers" tvg-logo="https://images.pluto.tv/channels/69afeefa0a7f2095e768401c/colorLogoPNG_1776168453662.png" group-title="Genel",The Millers
 https://jmp2.uk/plu-69afeefa0a7f2095e768401c.m3u8
-#EXTINF:-1 tvg-id="TV4.se" tvg-name="TV4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/TV4sweden_logo.svg/960px-TV4sweden_logo.svg.png" group-title="Genel",TV4
-http://edge02.cdn.omxx.net/live/se/se/unit/tv4/index.m3u8
-#EXTINF:-1 tvg-id="TV4Hits.se" tvg-name="TV4 Hits" tvg-logo="https://i.imgur.com/EPYOSwZ.png" group-title="Genel",TV4 Hits
-http://edge02.cdn.omxx.net/live/no/no/unit/c_more_hits_hd/index.m3u8
 #EXTINF:-1 tvg-id="AznewsTV.se" tvg-name="Aznews TV" tvg-logo="https://i.imgur.com/Kw17XfP.png" group-title="Haber",Aznews TV
 https://edge1.socialsmart.tv/aznews/smil/playlist.m3u8
 #EXTINF:-1 tvg-id="DiTV.se" tvg-name="Di TV" tvg-logo="https://i.imgur.com/zApTDWn.png" group-title="Haber",Di TV
@@ -237,8 +213,6 @@ https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx4/play
 https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/playlist.m3u8
 #EXTINF:-1 tvg-id="MiracleChannel.se" tvg-name="Miracle Channel" tvg-logo="https://i.imgur.com/rc68GZJ.png" group-title="Haber",Miracle Channel
 https://live.miracleonline.org/hls/miracle1.m3u8
-#EXTINF:-1 tvg-id="TV4Guld.se" tvg-name="TV4 Guld" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/TV4_Guld_Logo_2023.svg" group-title="Klasik",TV4 Guld
-http://edge02.cdn.omxx.net/live/se/se/unit/tv4_guld/index.m3u8
 #EXTINF:-1 tvg-id="Awkward.se" tvg-name="Awkward" tvg-logo="https://images.pluto.tv/channels/61c0925c738ecd000882450a/colorLogoPNG.png" group-title="Komedi",Awkward
 https://jmp2.uk/plu-61c0925c738ecd000882450a.m3u8
 #EXTINF:-1 tvg-id="BeavisandButtHead.se" tvg-name="Beavis and Butt-Head" tvg-logo="https://images.pluto.tv/channels/6486e8984cfc2c0008b6844e/colorLogoPNG.png" group-title="Komedi",Beavis and Butt-Head
@@ -287,32 +261,6 @@ https://jmp2.uk/plu-686faf533ffa5e0c912688e7.m3u8
 https://jmp2.uk/plu-68ac55bb3efb41cd979a65ec.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSport.se" tvg-name="Pluto TV Sport" tvg-logo="https://images.pluto.tv/channels/6357f3de3643ba0007bc0b50/colorLogoPNG_1746816938506.png" group-title="Spor",Pluto TV Sport
 https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8
-#EXTINF:-1 tvg-id="TV4Hockey.se" tvg-name="TV4 Hockey" tvg-logo="https://i.imgur.com/GZ0rLfa.png" group-title="Spor",TV4 Hockey
-http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8
-#EXTINF:-1 tvg-id="TV4Motor.se" tvg-name="TV4 Motor" tvg-logo="https://i.imgur.com/IWEOuwZ.png" group-title="Spor",TV4 Motor
-http://edge02.cdn.omxx.net/live/se/se/unit/tv4_motor/index.m3u8
-#EXTINF:-1 tvg-id="TV4SportLive1.se" tvg-name="TV4 Sport Live 1" tvg-logo="https://i.imgur.com/rveZPpn.png" group-title="Spor",TV4 Sport Live 1
-http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_1/index.m3u8
-#EXTINF:-1 tvg-id="TV4SportLive2.se" tvg-name="TV4 Sport Live 2" tvg-logo="https://i.imgur.com/a59DoEM.png" group-title="Spor",TV4 Sport Live 2
-http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8
-#EXTINF:-1 tvg-id="TV4SportLive3.se" tvg-name="TV4 Sport Live 3" tvg-logo="https://i.imgur.com/zkPpXQB.png" group-title="Spor",TV4 Sport Live 3
-http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8
-#EXTINF:-1 tvg-id="TV4SportLive4.se" tvg-name="TV4 Sport Live 4" tvg-logo="https://i.imgur.com/KBHOg6D.png" group-title="Spor",TV4 Sport Live 4
-http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8
-#EXTINF:-1 tvg-id="TV4Sportkanalen.se" tvg-name="TV4 Sportkanalen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TV4_Sportkanalen_Logo_2023.svg/960px-TV4_Sportkanalen_Logo_2023.svg.png" group-title="Spor",TV4 Sportkanalen
-http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8
-#EXTINF:-1 tvg-id="TV4Tennis.se" tvg-name="TV4 Tennis" tvg-logo="https://i.imgur.com/ZW4rCG1.png" group-title="Spor",TV4 Tennis
-http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8
-#EXTINF:-1 tvg-id="VSportExtra.se" tvg-name="V Sport Extra" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/32/V_Sport_Extra_HD_%282020%29.svg" group-title="Spor",V Sport Extra
-http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8
-#EXTINF:-1 tvg-id="VSportFootball.se" tvg-name="V Sport Football" tvg-logo="https://i.imgur.com/Bcrax0t.png" group-title="Spor",V Sport Football
-http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8
-#EXTINF:-1 tvg-id="VSportGolf.se" tvg-name="V Sport Golf" tvg-logo="https://i.imgur.com/r3XbOmM.png" group-title="Spor",V Sport Golf
-http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
-#EXTINF:-1 tvg-id="VSportMotor.se" tvg-name="V Sport Motor" tvg-logo="https://i.imgur.com/nNPkqrD.png" group-title="Spor",V Sport Motor
-http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
-#EXTINF:-1 tvg-id="VSportVinter.se" tvg-name="V Sport Vinter" tvg-logo="https://i.imgur.com/1vtjktv.png" group-title="Spor",V Sport Vinter
-http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8
 #EXTINF:-1 tvg-id="Boligkjopiblinde.se" tvg-name="Boligkjop i blinde" tvg-logo="https://images.pluto.tv/channels/63c6a1c46d126a000760b91c/colorLogoPNG.png" group-title="Yemek",Boligkjop i blinde
 https://jmp2.uk/plu-63c6a1c46d126a000760b91c.m3u8
 #EXTINF:-1 tvg-id="Boligkobiblinde.se" tvg-name="Boligkob i blinde" tvg-logo="https://images.pluto.tv/channels/63c6a27a4faf1c0007b48f7b/colorLogoPNG.png" group-title="Yemek",Boligkob i blinde
@@ -333,8 +281,6 @@ https://jmp2.uk/plu-61c18ec6ac860c0007684981.m3u8
 https://jmp2.uk/plu-61c1a05ef30f5d0007e562f3.m3u8
 #EXTINF:-1 tvg-id="Avatar.se" tvg-name="Avatar" tvg-logo="https://images.pluto.tv/channels/61c09b48d6d97900076e91c5/colorLogoPNG.png" group-title="Çocuk",Avatar
 https://jmp2.uk/plu-61c09b48d6d97900076e91c5.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.se" tvg-name="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="Çocuk",Nickelodeon
-http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nickelodeon/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVJuniorklubben.se" tvg-name="Pluto TV Juniorklubben" tvg-logo="https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoPNG_1748329348443.png" group-title="Çocuk",Pluto TV Juniorklubben
 https://jmp2.uk/plu-61c09a78bd194c0008decc28.m3u8
 #EXTINF:-1 tvg-id="PlutoTVKlassisketegnefilm.se" tvg-name="Pluto TV Klassiske tegnefilm" tvg-logo="https://images.pluto.tv/channels/67f508992ebe80e2929b5c98/colorLogoPNG_1748955041610.png" group-title="Çocuk",Pluto TV Klassiske tegnefilm

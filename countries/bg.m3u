@@ -58,13 +58,13 @@ http://100automoto.tv:1935/bgtv1/autotv/playlist.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.bg" tvg-name="Animal Planet" tvg-logo="https://i.postimg.cc/pd0kmDgK/Animal-Planet-Logo-PNG12.png" group-title="Genel",Animal Planet
 http://213.91.179.28:8000/play/a05r
 #EXTINF:-1 tvg-id="BNT1.bg" tvg-name="BNT 1" tvg-logo="https://i.imgur.com/7JU9b5j.png" group-title="Genel",BNT 1
-http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_1/index.m3u8
+https://shift03.isp.bg/BNT1_HD/index.m3u8
 #EXTINF:-1 tvg-id="BNT2.bg" tvg-name="BNT 2" tvg-logo="https://i.imgur.com/FyTUr9Q.png" group-title="Genel",BNT 2
-http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_2/index.m3u8
+https://shift03.isp.bg/BNT2_HD/index.m3u8
 #EXTINF:-1 tvg-id="BNT3.bg" tvg-name="BNT 3" tvg-logo="https://i.imgur.com/pPpSJ4u.png" group-title="Genel",BNT 3
-http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_3/index.m3u8
+https://shift03.isp.bg/BNT3_HD/index.m3u8
 #EXTINF:-1 tvg-id="BNT4.bg" tvg-name="BNT 4" tvg-logo="https://i.imgur.com/Lw8b3yu.png" group-title="Genel",BNT 4
-http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_4/index.m3u8
+https://shift03.isp.bg/BNT4_HD/index.m3u8
 #EXTINF:-1 tvg-id="bTV.bg" tvg-name="bTV" tvg-logo="https://i.imgur.com/l47z7gw.png" group-title="Genel",bTV
 http://85.11.189.178:8080/bTV/index.m3u8
 #EXTINF:-1 tvg-id="Eurocom.bg" tvg-name="Eurocom" group-title="Genel",Eurocom
@@ -137,12 +137,8 @@ https://cdn2.invivo.bg/Codefashion_5500/index.m3u8
 https://cdn2.invivo.bg/codehealth_test/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.bg" tvg-name="Disney Channel" tvg-logo="https://i.imgur.com/UxrAiAe.png" group-title="Çocuk",Disney Channel
 http://87.120.179.187:8000/play/a010
-#EXTINF:-1 tvg-id="DisneyJunior.bg" tvg-name="Disney Junior" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Çocuk",Disney Junior
-http://edge02.cdn.omxx.net/live/bg/bg/disney/disney_junior/index.m3u8
 #EXTINF:-1 tvg-id="EKids.bg" tvg-name="EKids" group-title="Çocuk",EKids
 http://78.108.244.134:8899/ekids
-#EXTINF:-1 tvg-id="NickJr.bg" tvg-name="Nick Jr." tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="Çocuk",Nick Jr.
-http://edge02.cdn.omxx.net/live/bg/bg/nickelodeon/nick_jr/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.bg" tvg-name="Nickelodeon" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Çocuk",Nickelodeon
 http://87.120.179.187:8000/play/a00x
 #EXTINF:-1 tvg-id="RING.bg" tvg-name="RING" group-title="Çocuk",RING

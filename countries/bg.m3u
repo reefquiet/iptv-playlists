@@ -139,6 +139,8 @@ https://cdn2.invivo.bg/codehealth_test/index.m3u8
 http://87.120.179.187:8000/play/a010
 #EXTINF:-1 tvg-id="EKids.bg" tvg-name="EKids" group-title="Çocuk",EKids
 http://78.108.244.134:8899/ekids
+#EXTINF:-1 tvg-id="NickJr.bg" tvg-name="Nick Jr." tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="Çocuk",Nick Jr.
+http://212.70.131.37:8000/play/a01t
 #EXTINF:-1 tvg-id="Nickelodeon.bg" tvg-name="Nickelodeon" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Çocuk",Nickelodeon
 http://87.120.179.187:8000/play/a00x
 #EXTINF:-1 tvg-id="RING.bg" tvg-name="RING" group-title="Çocuk",RING

@@ -57,6 +57,12 @@ https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
 https://51-170-59-73.sslip.io/tv/mixiatv.m3u8
 #EXTINF:-1 tvg-id="ROTVValencia.es" tvg-name="ROTV Valencia" tvg-logo="https://i.imgur.com/0TDnVQ4.png" group-title="Eğlence",ROTV Valencia
 https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8
+#EXTINF:-1 tvg-id="RTVELaModerna.es" tvg-name="RTVE La Moderna" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000036Q_20260901T054134SQUARE.png" group-title="Eğlence",RTVE La Moderna
+https://amg02282-rtve-amg02282c2-samsung-es-5839.playouts.now.amagi.tv/playlist/amg02282-rtve-playdocs-samsunges/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVELaPromesa.es" tvg-name="RTVE La Promesa" tvg-logo="https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaypromesa_nac.png" group-title="Eğlence",RTVE La Promesa
+https://amg02282-rtve-amg02282c6-samsung-es-5843.playouts.now.amagi.tv/playlist/amg02282-rtve-playepoca-samsunges/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVESaberyGanar.es" tvg-name="RTVE Saber y Ganar" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300004P0_20250819T033238SQUARE.png" group-title="Eğlence",RTVE Saber y Ganar
+https://amg02282-rtve-amg02282c4-samsung-es-5841.playouts.now.amagi.tv/playlist/amg02282-rtve-playsaberyganar-samsunges/playlist.m3u8
 #EXTINF:-1 tvg-id="UniversTV.es" tvg-name="Univers TV" tvg-logo="https://i.imgur.com/EW2bfix.png" group-title="Eğlence",Univers TV
 https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u8
 #EXTINF:-1 tvg-id="XPTV2.es" tvg-name="XPTV2" tvg-logo="https://i.imgur.com/74Z8ATB.png" group-title="Eğlence",XPTV2
@@ -73,6 +79,8 @@ https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
 #EXTINF:-1 tvg-id="MyTimeMovieNetwork.es" tvg-name="MyTime Movie Network" tvg-logo="https://i.imgur.com/pw4NZK1.png" group-title="Film",MyTime Movie Network
 https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVESomosCine.es" tvg-name="RTVE Somos Cine" tvg-logo="https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaysomoscine_nac.png" group-title="Film",RTVE Somos Cine
+https://amg02282-rtve-amg02282c5-samsung-es-5842.playouts.now.amagi.tv/playlist/amg02282-rtve-playsomoscine-samsunges/playlist.m3u8
 #EXTINF:-1 tvg-id="Squirrel.es" tvg-name="Squirrel" tvg-logo="https://i.imgur.com/9y8VcBr.png" group-title="Film",Squirrel
 https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
 #EXTINF:-1 tvg-id="101tvAntequera.es" tvg-name="101tv Antequera" tvg-logo="https://i.imgur.com/GzI3RC4.png" group-title="Genel",101tv Antequera
@@ -489,6 +497,8 @@ https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
 http://90.163.85.113:8093/stream/51/index.m3u8
 #EXTINF:-1 tvg-id="ElMueble.es" tvg-name="El Mueble" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d64983e2-55b1-410b-9599-98a28f7b94ba/Logo_ElMueble_1500x1000_AllWhite_-_Belen_Bruno.png" group-title="Yaşam",El Mueble
 https://jmp2.uk/plu-690dd10a37b131228d76d5b1.m3u8
+#EXTINF:-1 tvg-id="RTVECocina.es" tvg-name="RTVE Cocina" tvg-logo="https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaycocina_nac.png" group-title="Yemek",RTVE Cocina
+https://amg02282-rtve-amg02282c3-samsung-es-5840.playouts.now.amagi.tv/playlist/amg02282-rtve-playcrimen-samsunges/playlist.m3u8
 #EXTINF:-1 tvg-id="Clan.es" tvg-name="Clan" tvg-logo="https://i.ibb.co/vv3FC2Nv/clan.png" group-title="Çocuk",Clan
 https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
 #EXTINF:-1 tvg-id="ClanInternacional.es" tvg-name="Clan Internacional" tvg-logo="https://i.ibb.co/vv3FC2Nv/clan.png" group-title="Çocuk",Clan Internacional
